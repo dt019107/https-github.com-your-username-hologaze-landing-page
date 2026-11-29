@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="137.043" height="85.1968" viewBox="0 0 137.043 85.1968" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 10">
+<mask id="stroke0_0_22" fill="white">
+<path d="M135.092 7.80316L1.7883 7.80316V49.9077L28.6117 78.5193H135.092V7.80316Z"/>
+</mask>
+<path id="Rectangle 14" d="M135.092 7.80316L1.78831 7.80316V49.9077L28.6117 78.5193H135.092V7.80316Z" stroke-width="2" stroke="#3DDEED" stroke-opacity="0.8" mask="url(#stroke0_0_22)"/>
+<mask id="stroke1_0_22" fill="white">
+<path d="M132.979 10.4042H4.22673V48.6072L30.0747 76.0809H132.979V10.4042Z"/>
+</mask>
+<path id="Rectangle 15" d="M132.979 10.4042H4.22673V48.6072L30.0747 76.0809H132.979V10.4042Z" stroke-width="2" stroke="#3DDEED" stroke-opacity="0.8" mask="url(#stroke1_0_22)"/>
+<path id="Vector 12" d="M58.5237 5.52722V7.96571H1.95079V16.2566L0 13.9806V5.52722H58.5237Z" fill="#3DDEED" fill-opacity="0.8"/>
+<mask id="stroke2_0_22" fill="white">
+<path d="M133.142 4.55185L134.93 6.82777H108.919V0H115.747L119.486 4.55185H133.142Z"/>
+</mask>
+<path id="Vector 13" d="M134.93 6.82777L133.142 4.55185H119.486L115.747 0H108.919V6.82777H134.93Z" stroke-width="2" stroke="#3DDEED" stroke-opacity="0.8" mask="url(#stroke2_0_22)"/>
+<path id="Vector 14" d="M137.043 65.0264L134.93 62.913V78.3568H122.412L124.363 80.3075H137.043V65.0264Z" fill="#3DDEED" fill-opacity="0.8"/>
+<path id="Vector 16" d="M28.6117 84.6968V79.6573H91.3621L87.4605 84.6968H44.5431H28.6117Z" fill="#3DDEED" fill-opacity="0.8" stroke="#3DDEED" stroke-opacity="0.8"/>
+</g>
+</svg>

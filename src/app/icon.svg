@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="hg-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20112D" />
+      <stop offset="100%" stop-color="#0E0617" />
+    </linearGradient>
+    <linearGradient id="hg-border" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3DDEED" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#hg-bg)" stroke="url(#hg-border)" stroke-width="2.5" />
+  <!-- Geometric H in Cyan (#3DDEED) -->
+  <path d="M13 20H18.5V29.5H27.5V20H33V44H27.5V34.5H18.5V44H13V20Z" fill="#3DDEED" />
+  <!-- Geometric G in White (#FFFFFF) -->
+  <path d="M49.5 26.5C47.8 24.7 45.7 23.9 43.2 23.9C38.8 23.9 35.8 27.2 35.8 32C35.8 36.8 38.7 40.1 43.3 40.1C46.5 40.1 48.7 38.4 49.3 35.6H43.5V31.2H54.5V33.6C54.5 40.3 50.1 44.6 43.2 44.6C35.8 44.6 30.5 39.4 30.5 32C30.5 24.6 35.9 19.4 43.2 19.4C47.4 19.4 51 21 53.3 23.8L49.5 26.5Z" fill="#FFFFFF" />
+  <!-- Signature HoloGaze Cyan Dot -->
+  <rect x="50" y="40" width="5" height="5" rx="1" fill="#3DDEED" />
+</svg>
