@@ -6,10 +6,10 @@ import { AmbientGlow } from "@/components/ui/AmbientGlow";
 import { HoloGazeLogo } from "@/components/ui/HoloGazeLogo";
 
 const SOCIAL_LINKS = [
-  { name: "Twitter", href: "#hero", icon: "/assets/icon-twitter.svg" },
-  { name: "Instagram", href: "#hero", icon: "/assets/icon-instagram.svg" },
-  { name: "Discord", href: "#hero", icon: "/assets/icon-discord.svg" },
-  { name: "Facebook", href: "#hero", icon: "/assets/icon-facebook.svg" },
+  { name: "Twitter", href: "#hero", icon: "./assets/icon-twitter.svg" },
+  { name: "Instagram", href: "#hero", icon: "./assets/icon-instagram.svg" },
+  { name: "Discord", href: "#hero", icon: "./assets/icon-discord.svg" },
+  { name: "Facebook", href: "#hero", icon: "./assets/icon-facebook.svg" },
 ];
 
 const MENU_LINKS = [

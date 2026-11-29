@@ -9,22 +9,22 @@ const GAMES = [
   {
     id: "horizon",
     title: "Horizon : Call of the mountain",
-    image: "/assets/game-horizon.png",
+    image: "./assets/game-horizon.png",
   },
   {
     id: "alyx",
     title: "Half - Life : ALYX",
-    image: "/assets/game-alyx.png",
+    image: "./assets/game-alyx.png",
   },
   {
     id: "fight-night",
     title: "Fight Night Champion",
-    image: "/assets/game-fight-night.png",
+    image: "./assets/game-fight-night.png",
   },
   {
     id: "cod",
     title: "Call of Duty : Cold War",
-    image: "/assets/game-cod.png",
+    image: "./assets/game-cod.png",
   },
 ];
 

@@ -6,10 +6,10 @@ import { AmbientGlow } from "@/components/ui/AmbientGlow";
 import { Button } from "@/components/ui/Button";
 
 const SOCIAL_LINKS = [
-  { name: "Twitter", href: "#footer", icon: "/assets/icon-twitter.svg" },
-  { name: "Instagram", href: "#footer", icon: "/assets/icon-instagram.svg" },
-  { name: "Discord", href: "#footer", icon: "/assets/icon-discord.svg" },
-  { name: "Facebook", href: "#footer", icon: "/assets/icon-facebook.svg" },
+  { name: "Twitter", href: "#footer", icon: "./assets/icon-twitter.svg" },
+  { name: "Instagram", href: "#footer", icon: "./assets/icon-instagram.svg" },
+  { name: "Discord", href: "#footer", icon: "./assets/icon-discord.svg" },
+  { name: "Facebook", href: "#footer", icon: "./assets/icon-facebook.svg" },
 ];
 
 const EASE_EXPO: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -153,7 +153,7 @@ export function HeroSection() {
               className="mt-7 flex items-start gap-3 max-w-[490px]"
             >
               <motion.img
-                src="/assets/icon-star.svg"
+                src="./assets/icon-star.svg"
                 alt=""
                 width={22}
                 height={22}
@@ -176,7 +176,7 @@ export function HeroSection() {
                 <Button variant="primary" className="w-full sm:w-auto group">
                   <span>Visit Store</span>
                   <img
-                    src="/assets/icon-arrow-forward.svg"
+                    src="./assets/icon-arrow-forward.svg"
                     alt=""
                     width={24}
                     height={24}
@@ -285,7 +285,7 @@ export function HeroSection() {
                 >
                   <div className="relative flex items-center justify-center w-[137px] h-[85px]">
                     <img
-                      src="/assets/hud-pattern-100games.svg"
+                      src="./assets/hud-pattern-100games.svg"
                       alt=""
                       width={137}
                       height={85}
@@ -298,7 +298,7 @@ export function HeroSection() {
                 </motion.div>
 
                 <img
-                  src="/assets/hero-vr-user.png"
+                  src="./assets/hero-vr-user.png"
                   alt="Person wearing the HoloGaze virtual reality headset"
                   className="relative z-10 w-full h-auto object-contain select-none"
                 />
@@ -314,7 +314,7 @@ export function HeroSection() {
             >
               <div className="flex items-center gap-3.5 text-white/75">
                 <img
-                  src="/assets/icon-education.svg"
+                  src="./assets/icon-education.svg"
                   alt=""
                   width={30}
                   height={30}
@@ -326,7 +326,7 @@ export function HeroSection() {
               </div>
               <div className="flex items-center gap-3.5 text-white/75">
                 <img
-                  src="/assets/icon-training.svg"
+                  src="./assets/icon-training.svg"
                   alt=""
                   width={32}
                   height={32}

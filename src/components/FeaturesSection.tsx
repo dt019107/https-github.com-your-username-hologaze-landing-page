@@ -47,7 +47,7 @@ export function FeaturesSection() {
           >
             <div className="relative w-full max-w-[620px] flex items-center justify-center">
               <motion.img
-                src="/assets/features-orbit.svg"
+                src="./assets/features-orbit.svg"
                 alt=""
                 aria-hidden="true"
                 style={{ y: orbitParallaxY, rotate: orbitParallaxRotate }}
@@ -55,7 +55,7 @@ export function FeaturesSection() {
               />
               <motion.div style={{ y: headsetParallaxY }} className="relative z-10 w-[82%] max-w-[480px]">
                 <motion.img
-                  src="/assets/features-headset.png"
+                  src="./assets/features-headset.png"
                   alt="HoloGaze VR headset angled product view"
                   animate={{ y: [0, -10, 0] }}
                   transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
@@ -89,7 +89,7 @@ export function FeaturesSection() {
                   className="flex items-start gap-4 group"
                 >
                   <img
-                    src="/assets/icon-star.svg"
+                    src="./assets/icon-star.svg"
                     alt=""
                     width={22}
                     height={22}

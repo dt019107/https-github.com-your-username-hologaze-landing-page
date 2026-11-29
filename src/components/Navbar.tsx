@@ -113,7 +113,7 @@ export function Navbar() {
               className="shrink-0 opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
             >
               <img
-                src="/assets/icon-search.svg"
+                src="./assets/icon-search.svg"
                 alt=""
                 width={22}
                 height={22}
@@ -127,7 +127,7 @@ export function Navbar() {
             aria-label="Search games"
             className="lg:hidden inline-flex size-9 items-center justify-center rounded-[4px] hover:bg-white/10 transition-colors"
           >
-            <img src="/assets/icon-search.svg" alt="" width={22} height={22} className="size-[22px]" />
+            <img src="./assets/icon-search.svg" alt="" width={22} height={22} className="size-[22px]" />
           </a>
 
           <button
@@ -135,7 +135,7 @@ export function Navbar() {
             aria-label="Shopping bag"
             className="relative inline-flex size-9 items-center justify-center rounded-[4px] hover:bg-white/10 transition-colors cursor-pointer"
           >
-            <img src="/assets/icon-bag.svg" alt="" width={22} height={22} className="size-[22px]" />
+            <img src="./assets/icon-bag.svg" alt="" width={22} height={22} className="size-[22px]" />
           </button>
         </div>
       </div>

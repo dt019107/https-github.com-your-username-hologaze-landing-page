@@ -6,11 +6,11 @@ import { AmbientGlow } from "@/components/ui/AmbientGlow";
 import { Button } from "@/components/ui/Button";
 
 const AVATARS = [
-  { src: "/assets/avatar-1.png", alt: "Community member 1" },
-  { src: "/assets/avatar-2.png", alt: "Community member 2" },
-  { src: "/assets/avatar-3.png", alt: "Community member 3" },
-  { src: "/assets/avatar-4.png", alt: "Community member 4" },
-  { src: "/assets/avatar-5.png", alt: "Community member 5" },
+  { src: "./assets/avatar-1.png", alt: "Community member 1" },
+  { src: "./assets/avatar-2.png", alt: "Community member 2" },
+  { src: "./assets/avatar-3.png", alt: "Community member 3" },
+  { src: "./assets/avatar-4.png", alt: "Community member 4" },
+  { src: "./assets/avatar-5.png", alt: "Community member 5" },
 ];
 
 const EASE_EXPO: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -61,7 +61,7 @@ export function CreatorSection() {
               <Button variant="secondary" className="group">
                 <span>Read my blog</span>
                 <img
-                  src="/assets/icon-arrow-forward-cyan.svg"
+                  src="./assets/icon-arrow-forward-cyan.svg"
                   alt=""
                   width={24}
                   height={24}
@@ -106,7 +106,7 @@ export function CreatorSection() {
               <div className="relative p-[1.5px] bg-gradient-to-br from-[#BD00FF]/80 via-[#BD00FF]/20 to-[#BD00FF]/80 clip-chamfer-blog">
                 <div className="relative overflow-hidden bg-[#140822] clip-chamfer-blog">
                   <img
-                    src="/assets/blog-jane-wilson.png"
+                    src="./assets/blog-jane-wilson.png"
                     alt="Jane Wilson testing the HoloGaze VR headset in a neon-lit studio"
                     className="w-full h-[320px] sm:h-[420px] md:h-[500px] object-cover transition-transform duration-700 hover:scale-[1.03]"
                   />
@@ -120,7 +120,7 @@ export function CreatorSection() {
               >
                 <div className="flex items-center gap-3">
                   <img
-                    src="/assets/tweet-avatar.png"
+                    src="./assets/tweet-avatar.png"
                     alt="Jane Wilson profile picture"
                     width={55}
                     height={55}
@@ -156,7 +156,7 @@ export function CreatorSection() {
 
                 <div className="mt-3 pt-3 border-t border-[#CED5DC]/60 flex items-center justify-center">
                   <img
-                    src="/assets/tweet-actions.svg"
+                    src="./assets/tweet-actions.svg"
                     alt="Reply, Retweet, Like, and Share actions"
                     width={297}
                     height={18}
