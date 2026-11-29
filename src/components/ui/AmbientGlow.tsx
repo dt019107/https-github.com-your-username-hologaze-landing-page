@@ -7,7 +7,7 @@ export function AmbientGlow({ color = "purple", className = "" }: AmbientGlowPro
   const bg =
     color === "cyan"
       ? "bg-[radial-gradient(circle,rgba(61,222,237,0.18)_0%,rgba(61,222,237,0)_70%)]"
-      : "bg-[radial-gradient(circle,rgba(189,0,255,0.22)_0%,rgba(80,37,95,0.12)_40%,rgba(14,6,23,0)_70%)]";
+      : "bg-[radial-gradient(circle,rgba(189,0,255,0.18)_0%,rgba(53,20,64,0.12)_40%,rgba(0,0,0,0)_70%)]";
 
   return (
     <div

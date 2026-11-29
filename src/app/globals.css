@@ -2,10 +2,10 @@
 @source "../";
 
 :root {
-  --bg-base: #0e0617;
-  --bg-surface: #20112d;
+  --bg-base: #000000;
+  --bg-surface: #111111;
   --bg-surface-alt: #182627;
-  --bg-glow-purple: #50255f;
+  --bg-glow-purple: #351440;
   --accent-cyan: #3ddeed;
   --accent-purple: #bd00ff;
   --text-primary: #ffffff;

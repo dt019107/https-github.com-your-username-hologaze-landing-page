@@ -154,7 +154,7 @@ export function Navbar() {
         <nav
           id="mobile-nav"
           aria-label="Mobile navigation"
-          className="md:hidden mx-6 mt-4 rounded-[8px] border border-white/10 bg-[#20112D]/95 backdrop-blur-md p-6 flex flex-col gap-4"
+          className="md:hidden mx-6 mt-4 rounded-[8px] border border-white/10 bg-[#111111]/95 backdrop-blur-md p-6 flex flex-col gap-4"
         >
           {NAV_LINKS.map((link) => (
             <a

@@ -156,7 +156,7 @@ export function TopGamesSection() {
                         : "bg-white/15 group-hover:bg-[#BD00FF]"
                     }`}
                   >
-                    <div className="relative aspect-[448/461] overflow-hidden bg-[#140822] clip-chamfer-tr">
+                    <div className="relative aspect-[448/461] overflow-hidden bg-black clip-chamfer-tr">
                       <img
                         src={game.image}
                         alt={game.title}

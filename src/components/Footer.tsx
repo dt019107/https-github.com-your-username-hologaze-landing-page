@@ -53,7 +53,7 @@ export function Footer() {
   return (
     <footer
       id="footer"
-      className="relative mt-20 overflow-hidden bg-gradient-to-b from-[#160A24]/90 via-[#10061B] to-[#090310]"
+      className="relative mt-20 overflow-hidden bg-black border-t border-white/10"
     >
       {/* Top luminous hairline border */}
       <div
@@ -164,7 +164,7 @@ export function Footer() {
               </p>
 
               <form onSubmit={handleSubscribe} noValidate className="mt-5">
-                <div className="flex flex-col sm:flex-row items-stretch rounded-[6px] border border-white/15 bg-[#0E0617]/70 focus-within:border-[#3DDEED]/70 overflow-hidden transition-colors">
+                <div className="flex flex-col sm:flex-row items-stretch rounded-[6px] border border-white/15 bg-black/70 focus-within:border-[#3DDEED]/70 overflow-hidden transition-colors">
                   <label htmlFor="newsletter-email" className="sr-only">
                     Email address
                   </label>

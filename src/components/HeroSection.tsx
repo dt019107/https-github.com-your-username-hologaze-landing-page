@@ -270,7 +270,7 @@ export function HeroSection() {
                       <span className="size-2 rounded-full bg-[#3DDEED] shadow-[0_0_8px_#3DDEED]" />
                     </span>
                   </div>
-                  <div className="relative -mt-10 ml-2 px-5 py-3 border border-[#3DDEED]/50 bg-[#0E0617]/75 backdrop-blur-sm rounded-[4px] shadow-[0_0_24px_rgba(61,222,237,0.18)]">
+                  <div className="relative -mt-10 ml-2 px-5 py-3 border border-[#3DDEED]/50 bg-black/80 backdrop-blur-sm rounded-[4px] shadow-[0_0_24px_rgba(61,222,237,0.18)]">
                     <span className="text-[15px] font-medium text-[#3DDEED]">Hello, John</span>
                   </div>
                 </motion.div>

@@ -25,7 +25,7 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Sarpanch:wght@700&display=swap"
         />
       </head>
-      <body className="min-h-screen bg-[#0E0617] text-white font-sans selection:bg-[#3DDEED] selection:text-[#182627] overflow-x-hidden">
+      <body className="min-h-screen bg-black text-white font-sans selection:bg-[#3DDEED] selection:text-[#182627] overflow-x-hidden">
         <MotionProvider>{children}</MotionProvider>
       </body>
     </html>

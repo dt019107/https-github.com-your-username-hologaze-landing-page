@@ -104,7 +104,7 @@ export function CreatorSection() {
           >
             <div className="relative w-full max-w-[688px] pb-20 md:pb-24">
               <div className="relative p-[1.5px] bg-gradient-to-br from-[#BD00FF]/80 via-[#BD00FF]/20 to-[#BD00FF]/80 clip-chamfer-blog">
-                <div className="relative overflow-hidden bg-[#140822] clip-chamfer-blog">
+                <div className="relative overflow-hidden bg-black clip-chamfer-blog">
                   <img
                     src="./assets/blog-jane-wilson.png"
                     alt="Jane Wilson testing the HoloGaze VR headset in a neon-lit studio"
